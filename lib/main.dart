@@ -23,6 +23,8 @@ class BMICalculatorApp extends StatelessWidget {
 }
 
 class BMICalculator extends StatefulWidget {
+  const BMICalculator({super.key});
+
 
   @override
   _BMICalculatorState createState() => _BMICalculatorState();
@@ -81,7 +83,7 @@ class _BMICalculatorState extends State<BMICalculator> {
           mainAxisAlignment: MainAxisAlignment.center,
           children:[ 
             
-          Container(
+          SizedBox(
             width: 300,
             child: TextField(
               controller: heightController,
@@ -93,7 +95,7 @@ class _BMICalculatorState extends State<BMICalculator> {
             ),
           ),
                 SizedBox(height: 25),
-          Container(
+          SizedBox(
             width: 300,
             child: TextField(
               controller:weightController,
